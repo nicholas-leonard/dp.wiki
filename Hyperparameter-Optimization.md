@@ -1,0 +1,14 @@
+#  Hyperparameter Optimization  #
+
+This page is for those wishing to optimize the hyperparameters of the different example scripts in dp.
+
+## Deep Inception ##
+
+### Svhn ###
+
+base command : 
+`th examples/deepinception.lua --batchSize 128 --accUpdate --progress --cuda` 
+
+| Command  | Train Accuracy | Valid Accuracy | Test Accuracy |
+|:----------------------------------------------------------------------:|:------:|:------:|:------:| 
+| --convChannelSize '{32}' --dropout --lecunlcn | 0.8108 | 0.8649 |  0.8529 |
