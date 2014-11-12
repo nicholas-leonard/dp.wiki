@@ -10,6 +10,6 @@ base command :
 `th examples/deepinception.lua --batchSize 128 --accUpdate --progress --cuda` 
 
 
-| Command  | Train Accuracy | Valid Accuracy | Test Accuracy |
-|:----------------------------------------------------------------------:|:------:|:------:|:------:| 
-| --convChannelSize '{32}' --dropout --lecunlcn | 0.8108 | 0.8649 |  0.8529 |
+| Command  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
+|:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
+| --convChannelSize '{32}' --dropout --lecunlcn | 64 | 0.8108 | 0.8649 |  0.8529 |
