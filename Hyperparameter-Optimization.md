@@ -3,6 +3,7 @@
 This page is for those wishing to optimize the hyperparameters of the different example scripts in dp.
 
 ## Deep Inception ##
+ Hyper-parameter optimization using the `deepinception.lua` script.
 
 ### Svhn ###
 
