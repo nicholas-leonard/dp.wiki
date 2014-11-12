@@ -1,5 +1,3 @@
-#  Hyperparameter Optimization  #
-
 This page is for those wishing to optimize the hyperparameters of the different example scripts in dp.
 
 ## Deep Inception ##
