@@ -6,7 +6,9 @@ This page is for those wishing to optimize the hyperparameters of the different 
 ### Svhn ###
 
 base command : 
+
 `th examples/deepinception.lua --batchSize 128 --accUpdate --progress --cuda` 
+
 
 | Command  | Train Accuracy | Valid Accuracy | Test Accuracy |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:| 
