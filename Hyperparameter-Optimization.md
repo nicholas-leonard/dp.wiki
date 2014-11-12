@@ -1,13 +1,16 @@
 This page is for those wishing to optimize the hyperparameters of the different example scripts in dp.
 
 ## Deep Inception ##
- Hyper-parameter optimization using the `deepinception.lua` script.
+Hyper-parameter optimization using the `deepinception.lua` script.
 
 ### Svhn ###
+
+Hyper-parameter optimization of the `deepinception.lua` script for training the Google Street View House Numbers (SVHN) dataset.
 
 base command : 
 
 `th examples/deepinception.lua --batchSize 128 --accUpdate --progress --cuda` 
+
 
 
 | Command  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
