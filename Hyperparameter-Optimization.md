@@ -11,9 +11,9 @@ base command :
 
 `th examples/deepinception.lua --batchSize 128 --accUpdate --progress --cuda` 
 
+The following table contains different inflections of the above command
 
-
-| Command  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
+| Hyper-parameters  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
 | --batchSize 64 --learningRate 0.01 --activation HardTanh --hiddenSize '{4000,4000}' --lecunlcn --dropout | 598 | 0.8467 | 0.8948 | 0.8897 |
 | --convChannelSize '{32}' --dropout --lecunlcn | 64 | 0.8108 | 0.8649 |  0.8529 |
