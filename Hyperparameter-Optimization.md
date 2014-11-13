@@ -1,8 +1,8 @@
 This page is for those wishing to optimize the hyperparameters of the different example scripts in dp.
 
-## Svhn ##
+## Svhn  ##
 
-### Convolution Neural Network ###
+### Convolution Neural Network  ###
 
 `th examples/convolutionneuralnetwork.lua --dataset Svhn --learningRate 0.1 --maxNormPeriod 1  --accUpdate --cuda --maxOutNorm 1`
 
@@ -10,7 +10,7 @@ This page is for those wishing to optimize the hyperparameters of the different 
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
 |  --batchSize 32 --channelSize '{32,64}' --activation ReLU --hiddenSize '{1000}' --lecunlcn --normalInit | 27 |0.9954 | 0.9135 | 0.9018
 
-### Deep Inception ### 
+### Deep Inception 
 Hyper-parameter optimization of the `deepinception.lua` script for training the Google Street View House Numbers (SVHN) dataset.
 
 base command : 
