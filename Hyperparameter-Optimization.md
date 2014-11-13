@@ -25,3 +25,9 @@ The following table contains different inflections of the above command
 | --batchSize 32 --convChannelSize '{16}' --lecunlcn --hiddenSize '{2000}' --maxTries 100 --learningRate 0.01 | 88 |0.9999 | 0.8961 | 0.8849|
 | --convChannelSize '{32}' --dropout --lecunlcn | 64 | 0.8108 | 0.8649 |  0.8529 |
 | --convChannelSize '{32}' --lecunlcn | 164 | 0.9999 | 0.8600 | 0.8473 |
+
+
+## BillionWords ##
+
+Training is underway for :
+`th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 100000000 --validEpochSize 1000000 --softmaxtree --hiddenSize 300 --useDevice 4 --rho 5 --cuda --maxTries 50`
