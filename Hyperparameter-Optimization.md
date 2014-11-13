@@ -26,8 +26,14 @@ The following table contains different inflections of the above command
 | --convChannelSize '{32}' --dropout --lecunlcn | 64 | 0.8108 | 0.8649 |  0.8529 |
 | --convChannelSize '{32}' --lecunlcn | 164 | 0.9999 | 0.8600 | 0.8473 |
 
+In progress:
+`th examples/deepinception.lua --batchSize 64 --learningRate 0.1 --activation ReLU --hiddenSize '{4000,4000}' --lecunlcn --dropout --accUpdate --normalInit --cuda --useDevice 2 > ../results/deepsvhn6.txt`
+
+`th examples/deepinception.lua --batchSize 64 --learningRate 0.1 --activation ReLU --convChannelSize '{8,16}' --incepChannelSize '{{24,32},{32,48}}' --hiddenSize '{4000,4000}' --lecunlcn --dropout --accUpdate --normalInit --cuda --useDevice 3 > ../results/deepsvhn7.txt`
 
 ## BillionWords ##
 
-Training is underway for :
+In progress :
 `th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 100000000 --validEpochSize 1000000 --softmaxtree --hiddenSize 300 --useDevice 4 --rho 5 --cuda --maxTries 50`
+
+`th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 100000000 --validEpochSize 1000000 --softmaxtree --hiddenSize 500 --useDevice 1 --rho 5 --cuda --maxTries 50`
