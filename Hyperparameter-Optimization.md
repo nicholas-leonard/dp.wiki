@@ -23,6 +23,7 @@ The following table contains different inflections of the above command
 
 | Hyper-parameters  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
+| --batchSize 64 --learningRate 0.1 --activation ReLU --hiddenSize '{4000,4000,4000}' --lecunlcn --dropout --normalInit | 106 | 0.9499 | 0.9432 | 0.9435
 | --batchSize 64 --learningRate 0.01 --activation HardTanh --hiddenSize '{4000,4000}' --lecunlcn --dropout | 598 | 0.8467 | 0.8948 | 0.8897 |
 | --batchSize 32 --convChannelSize '{16}' --lecunlcn --hiddenSize '{2000}' --maxTries 100 --learningRate 0.01 | 88 |0.9999 | 0.8961 | 0.8849|
 | --convChannelSize '{32}' --dropout --lecunlcn | 64 | 0.8108 | 0.8649 |  0.8529 |
