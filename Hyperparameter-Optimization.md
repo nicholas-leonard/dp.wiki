@@ -4,12 +4,14 @@ This page is for those wishing to optimize the hyperparameters of the different 
 
 ### Convolution Neural Network  ###
 
-`th examples/convolutionneuralnetwork.lua --dataset Svhn --learningRate 0.1 --maxNormPeriod 1  --accUpdate --cuda --maxOutNorm 1`
+`th examples/convolutionneuralnetwork.lua --dataset Svhn --learningRate 0.1 --maxNormPeriod 1  --accUpdate --cuda --maxOutNorm 1 --batchSize 32`
 
 | Hyper-parameters  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
-|  --batchSize 32 --channelSize '{32,64}' --activation ReLU --hiddenSize '{1000}' --lecunlcn --normalInit | 27 |0.9954 | 0.9135 | 0.9018 | 
-| --activation ReLU --hiddenSize '{2000}' --dropout --batchSize 32 --channelSize '{32,64}' --maxOutNorm 1 --lecunlcn --normalInit | 8 | 0.8858 | 0.9160 | 0.9038 |
+| --activation ReLU --hiddenSize '{3000,2000}' --dropout --channelSize '{32,64}' --lecunlcn --normalInit | 17 |0.9356 | 0.9263 | 0.9208 |
+| --activation ReLU --hiddenSize '{2000}' --dropout --channelSize '{32,64}' --lecunlcn --normalInit | 8 | 0.8858 | 0.9160 | 0.9038 |
+|  --activation ReLU --hiddenSize '{1000}' --channelSize '{32,64}' --lecunlcn --normalInit | 27 |0.9954 | 0.9135 | 0.9018 | 
+
 ### Deep Inception 
 Hyper-parameter optimization of the `deepinception.lua` script for training the Google Street View House Numbers (SVHN) dataset.
 
