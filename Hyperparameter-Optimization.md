@@ -9,8 +9,7 @@ This page is for those wishing to optimize the hyperparameters of the different 
 | Hyper-parameters  | Epoch | Train Accuracy | Valid Accuracy | Test Accuracy |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
 | --activation ReLU --hiddenSize '{3000,2000}' --dropout --channelSize '{32,64}' --lecunlcn --normalInit | 17 |0.9356 | 0.9263 | 0.9208 |
-| --activation ReLU --hiddenSize '{3000,2000}' --dropout 
---channelSize '{32,48,64}' --padding '{2,2,2}' --normalInit --lecunlcn | 10 | 0.9168 | 0.9211 | 0.9182 |
+| --activation ReLU --hiddenSize '{3000,2000}' --dropout --channelSize '{32,48,64}' --padding '{2,2,2}' --normalInit --lecunlcn | 10 | 0.9168 | 0.9211 | 0.9182 |
 | --activation ReLU --hiddenSize '{2000}' --dropout --channelSize '{32,64}' --lecunlcn --normalInit | 8 | 0.8858 | 0.9160 | 0.9038 |
 |  --activation ReLU --hiddenSize '{1000}' --channelSize '{32,64}' --lecunlcn --normalInit | 27 |0.9954 | 0.9135 | 0.9018 | 
 
