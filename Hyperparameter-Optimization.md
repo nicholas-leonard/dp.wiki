@@ -18,18 +18,13 @@ Hyper-parameter optimization of the `deepinception.lua` script for training the 
 
 base command : 
 
-`th examples/deepinception.lua --batchSize 128 --learningRate 0.1 --accUpdate --progress --cuda` 
+`th examples/deepinception.lua --accUpdate --progress --cuda --batchSize 64 --learningRate 0.1 --activation ReLU` 
 
 The following table contains different inflections of the above command
 
 | Hyper-parameters  | Epoch | Train | Valid | Test |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
-| --batchSize 64 --learningRate 0.1 --activation ReLU --hiddenSize '{4000,4000,4000}' --lecunlcn --dropout --normalInit | 106 | 0.9499 | 0.9432 | 0.9435 |
-| --batchSize 64 --learningRate 0.1 --activation ReLU --hiddenSize '{4000,4000,4000}' --momentum 0.9 --lecunlcn --dropout --normalInit | 128 | 0.9512 | 0.9427 | 0.9442 |
-| --batchSize 64 --learningRate 0.01 --activation HardTanh --hiddenSize '{4000,4000}' --lecunlcn --dropout | 598 | 0.8467 | 0.8948 | 0.8897 |
-| --batchSize 32 --convChannelSize '{16}' --lecunlcn --hiddenSize '{2000}' --maxTries 100 --learningRate 0.01 | 88 |0.9999 | 0.8961 | 0.8849|
-| --convChannelSize '{32}' --dropout --lecunlcn | 64 | 0.8108 | 0.8649 |  0.8529 |
-| --convChannelSize '{32}' --lecunlcn | 164 | 0.9999 | 0.8600 | 0.8473 |
+| --hiddenSize '{4000,4000,4000}' --lecunlcn --dropout --normalInit | 49 | 0.9707 | 0.9752 | 0.9629 |
 
 ## BillionWords ##
 
