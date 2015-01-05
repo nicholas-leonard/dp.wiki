@@ -31,4 +31,22 @@ The following table contains different inflections of the above command
 In progress :
 `th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 100000000 --validEpochSize 1000000 --softmaxtree --hiddenSize 300 --useDevice 4 --rho 5 --cuda --maxTries 50`
 
-`th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 100000000 --validEpochSize 1000000 --softmaxtree --hiddenSize 500 --useDevice 1 --rho 5 --cuda --maxTries 50`
+This one was really unstable (ran for 60 epochs):
+```bash
+th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 200000000 --validEpochSize -1 --softmaxtree --hiddenSize 500 --maxOutNorm 2 --useDevice 2 --rho 5 --cuda --maxTries 100 --progress --maxWait 1 --learningRate 2 --decayFactor 0.7 --xpPath '/home/nicholas14/save/rhea:1418341272:1.dat'
+==> epoch # 12 for optimizer
+ [================================ 200000000/200000000 =======================>] ETA: 0ms | Step: 0ms
+
+==> epoch size = 200000000 examples
+==> batch duration = 0.13946574515462 ms
+==> epoch duration = 27893.149030924 s
+==> example speed = 7170.2194606378 examples/s
+==> batch speed = 112.04055865242 batches/s
+ [================================ 7937041/7937041 ===========================>] ETA: 0ms | Step: 0ms
+rhea:1418341272:1:optimizer:loss avgError 5.5206494449397
+rhea:1418341272:1:validator:loss avgError 5.5606322623734
+rhea:1418341272:1:tester:loss avgError 5.5568762899011
+rhea:1418341272:1:optimizer:perplexity perplexity = 249.79721405813
+rhea:1418341272:1:validator:perplexity perplexity = 259.9871644699
+rhea:1418341272:1:tester:perplexity perplexity = 259.01249140542
+```
