@@ -28,8 +28,9 @@ The following table contains different inflections of the above command
 
 ## BillionWords ##
 
-In progress :
-`th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 100000000 --validEpochSize 1000000 --softmaxtree --hiddenSize 300 --useDevice 4 --rho 5 --cuda --maxTries 50`
+In progress (currently has PPL for 146):
+`th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 200000000 --validEpochSize -1 --softmaxtree --hiddenSize 500 --maxOutNorm 2 --useDevice 1 --rho 5 --cuda --maxTries 100 --maxWait 1 --learningRate 2 --decayFactor 0.7 --forceForget`
+The key seems to be `--forceForget`
 
 This one was really unstable (ran for 60 epochs):
 ```bash
