@@ -28,9 +28,27 @@ The following table contains different inflections of the above command
 
 ## BillionWords ##
 
-In progress (currently has PPL for 146):
-`th examples/recurrentlanguagemodel.lua --batchSize 64 --trainEpochSize 200000000 --validEpochSize -1 --softmaxtree --hiddenSize 500 --maxOutNorm 2 --useDevice 1 --rho 5 --cuda --maxTries 100 --maxWait 1 --learningRate 2 --decayFactor 0.7 --forceForget`
-The key seems to be `--forceForget`
+Best so far. The key seems to be `--forceForget`
+```bash
+th examples/recurrentlanguagemodel.lua --batchSize 64 
+--trainEpochSize 200000000 --validEpochSize -1 --softmaxtree 
+--hiddenSize 500 --maxOutNorm 2 --useDevice 1 --rho 5 --cuda 
+--maxTries 100 --maxWait 1 --learningRate 2 --decayFactor 0.7 
+--forceForget
+==> epoch # 62 for optimizer
+==> epoch size = 200000000 examples
+==> batch duration = 0.15673168840051 ms
+==> epoch duration = 31346.337680101 s
+==> example speed = 6380.3306798089 examples/s
+==> batch speed = 99.698441071279 batches/s
+localhost:1420735570:1:optimizer:loss avgError 5.0304999091405
+localhost:1420735570:1:validator:loss avgError 4.8598861868066
+localhost:1420735570:1:tester:loss avgError 4.8469628958766
+localhost:1420735570:1:optimizer:perplexity perplexity = 153.00948441942
+localhost:1420735570:1:validator:perplexity perplexity = 129.00951828653
+localhost:1420735570:1:tester:perplexity perplexity = 127.35301752411
+SaveToFile: saving to /var/lib/torch/save/localhost:1420735570:1.dat
+```
 
 This one was really unstable (ran for 60 epochs):
 ```bash
