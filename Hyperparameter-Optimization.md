@@ -24,7 +24,8 @@ The following table contains different inflections of the above command
 
 | Hyper-parameters  | Epoch | Train | Valid | Test |
 |:----------------------------------------------------------------------:|:------:|:------:|:------:|:------:| 
-| --hiddenSize '{4000,4000,4000}' --lecunlcn --dropout --normalInit | 49 | 0.9707 | 0.9752 | 0.9629 |
+| --hiddenSize '{4000,4000,4000}' --batchNorm  | 47 | 0.9999 | 0.9803 | 0.9717 |
+| --hiddenSize '{4000,4000,4000}' --lecunlcn --dropout | 49 | 0.9707 | 0.9752 | 0.9629 |
 
 ## BillionWords ##
 
